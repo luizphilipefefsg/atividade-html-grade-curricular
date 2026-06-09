@@ -1,4 +1,4 @@
-# Atualização do Projeto: Grade Curricular e Reflexão Académica 🎓
+Grade Curricular e Reflexão Académica 🎓
 
 Este repositório foi atualizado para cumprir os requisitos da nova atividade prática do curso técnico. O objetivo desta etapa foi consolidar o uso de tabelas estruturadas em HTML para exibição de dados e aplicar tags de texto para a redação de um resumo crítico sobre a trajetória no curso.
 
